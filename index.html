@@ -13,42 +13,23 @@ header {display:flex;align-items:center;justify-content:space-between;flex-wrap:
 strong {color:white}
 svg {vertical-align:middle;margin-right:.55rem;color:#ff9754}
 a {color:#ffac76;text-underline-offset:.2em;overflow-wrap:anywhere}
-a:focus-visible {outline:2px solid currentColor;outline-offset:4px}
+select:focus-visible,a:focus-visible {outline:2px solid currentColor;outline-offset:4px}
 h1,h2 {line-height:1.15;color:#fff;text-wrap:balance}
 h1 {font-size:clamp(1.65rem,6vw,3rem);letter-spacing:-.035em;margin:2rem 0 .6rem;overflow-wrap:anywhere;hyphens:auto}
 h2 {font-size:1.3rem;margin:2rem 0 .5rem}
 p {margin:.5rem 0 1rem}
 time {color:#b3b3bd;font-size:.9rem}
 .intro {padding:1rem 1.2rem;background:#262220;border-left:3px solid #ff9754;margin:1.6rem 0}
-#ru {display:none}
-#ru:target {display:block}
-#ru:target ~ #en {display:none}
-</style>
-</head>
-<body>
-<main>
-<article id="ru" lang="ru">
-<header><strong><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M2 12v4m6-9v14m6-19v24m6-18v12m6-8v4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Cinema Rumble</strong><a href="#en" lang="en">English</a></header>
-<h1>Политика конфиденциальности</h1>
-<time datetime="2026-12-29">Обновлено 29 декабря 2026 г.</time>
-<p class="intro">Cinema Rumble превращает окружающий звук в вибрацию геймпада. Звук обрабатывается на вашем устройстве. Приложение не сохраняет аудиозаписи и не передаёт звук разработчику, Apple или другим лицам.</p>
-<h2>Когда работает микрофон</h2>
-<p>Когда вы запускаете сеанс и разрешаете доступ к микрофону, приложение анализирует звук в реальном времени. В микрофон могут попадать и разговоры поблизости. Для анализа приложение временно держит короткие фрагменты звука в оперативной памяти. В некоторых режимах оно использует встроенную технологию Apple Sound Analysis, чтобы отличить музыку от других звуков.</p>
-<p>Активный сеанс может продолжаться в фоне и при заблокированном экране. Чтобы выключить микрофон в приложении, нажмите центральную кнопку «Остановить». Уменьшение силы вибрации до нуля не останавливает анализ звука.</p>
-<p>Чтобы отозвать разрешение, откройте «Настройки» → «Конфиденциальность и безопасность» → «Микрофон» и отключите Cinema Rumble. Без этого разрешения вибрация в ответ на звук недоступна.</p>
-<h2>Геймпад и настройки</h2>
-<p>Приложение проверяет подключение геймпада, его название и поддержку вибрации. На геймпад поступают команды вибрации. Приложение не ведёт историю подключений.</p>
-<p>Язык, выбранный режим, параметры вибрации и отметка о просмотре вводных подсказок хранятся на устройстве. Чтобы удалить эти настройки, полностью удалите приложение с устройства. При сгрузке приложения настройки сохраняются.</p>
-<h2>Пробный период и покупки</h2>
-<p>Apple обрабатывает покупки и их восстановление через App Store. Для проверки доступа Cinema Rumble получает через StoreKit сведения о продукте, дате активации пробного периода и статусе покупки, включая её отмену. Приложение проверяет их на устройстве. Разработчик не получает реквизиты карты.</p>
-<p>Удаление приложения не стирает историю покупок в App Store и не запускает пробный период заново. К обработке данных в App Store и на страницах поддержки Apple, которые вы открываете из приложения, применяется <a href="https://www.apple.com/legal/privacy/">политика конфиденциальности Apple</a>.</p>
-<h2>Аналитика и отслеживание</h2>
-<p>У Cinema Rumble нет собственной системы учётных записей. В приложении нет рекламы или сторонних средств аналитики. Оно не отслеживает вас в других приложениях и на сайтах. Разработчик не продаёт ваши данные и не передаёт их рекламодателям.</p>
-<h2>Связь с разработчиком</h2>
-<p>По вопросам конфиденциальности или для удаления переписки напишите разработчику Mikhail Kokrin на <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. Если вы напишете, разработчик получит ваш адрес и содержание письма. Они используются для ответа и хранятся до решения вопроса, если закон не требует более длительного хранения.</p>
-</article>
-<article id="en">
-<header><strong><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M2 12v4m6-9v14m6-19v24m6-18v12m6-8v4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Cinema Rumble</strong><a href="#ru" lang="ru">Русский</a></header>
+
+select {font:inherit;color:white;background:#242529;border:1px solid #626268;border-radius:.7rem;min-height:44px;max-width:100%;padding:.45rem .6rem}
+article {scroll-margin-top:12rem;overflow-wrap:anywhere}
+footer {border-top:1px solid #454548;padding-top:1.2rem;margin-top:2rem}
+details+footer {border:0;padding:0}
+noscript a {display:inline-block;margin:.4rem}
+</style></head><body><main>
+<header><strong><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M2 12v4m6-9v14m6-19v24m6-18v12m6-8v4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Cinema Rumble</strong><select hidden><option lang="en" value="en">English</option><option lang="ru" value="ru">Русский</option><option lang="de" value="de">Deutsch</option><option lang="es" value="es">Español</option><option lang="fr" value="fr">Français</option><option lang="it" value="it">Italiano</option><option lang="pt-BR" value="pt-BR">Português (Brasil)</option><option lang="zh-Hans" value="zh-Hans">简体中文</option><option lang="ja" value="ja">日本語</option><option lang="ko" value="ko">한국어</option><option lang="tr" value="tr">Türkçe</option><option lang="pl" value="pl">Polski</option></select></header>
+<noscript><a lang="en" href="#en">English</a><a lang="ru" href="#ru">Русский</a><a lang="de" href="#de">Deutsch</a><a lang="es" href="#es">Español</a><a lang="fr" href="#fr">Français</a><a lang="it" href="#it">Italiano</a><a lang="pt-BR" href="#pt-BR">Português (Brasil)</a><a lang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="ja" href="#ja">日本語</a><a lang="ko" href="#ko">한국어</a><a lang="tr" href="#tr">Türkçe</a><a lang="pl" href="#pl">Polski</a></noscript>
+<article lang="en" id="en" data-label="Language" data-suffix=" · Cinema Rumble">
 <h1>Privacy Policy</h1>
 <time datetime="2026-12-29">Updated December 29, 2026</time>
 <p class="intro">Cinema Rumble turns nearby sounds into controller vibrations. Audio stays on your device. The app never saves recordings or sends audio to the developer, Apple, or anyone else.</p>
@@ -66,7 +47,139 @@ time {color:#b3b3bd;font-size:.9rem}
 <p>Cinema Rumble has no account system of its own, ads, or third-party analytics. The app does not track you across apps or websites. The developer does not sell your data or share it with advertisers.</p>
 <h2>Contact the developer</h2>
 <p>For privacy questions or to request deletion of your correspondence, email Mikhail Kokrin at <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. If you write, the developer receives your email address and message, uses them to respond, and keeps them until your inquiry is resolved unless the law requires longer retention.</p>
+<footer><a href="support.html#en">Cinema Rumble Support</a></footer>
+</article>
+<article lang="ru" id="ru" data-label="Язык" data-suffix=" · Cinema Rumble">
+<h1>Политика конфиденциальности</h1>
+<time datetime="2026-12-29">Обновлено 29 декабря 2026 г.</time>
+<p class="intro">Cinema Rumble превращает окружающий звук в вибрацию геймпада. Звук обрабатывается на вашем устройстве. Приложение не сохраняет аудиозаписи и не передаёт звук разработчику, Apple или другим лицам.</p>
+<h2>Когда работает микрофон</h2>
+<p>Когда вы запускаете сеанс и разрешаете доступ к микрофону, приложение анализирует звук в реальном времени. В микрофон могут попадать и разговоры поблизости. Для анализа приложение временно держит короткие фрагменты звука в оперативной памяти. В некоторых режимах оно использует встроенную технологию Apple Sound Analysis, чтобы отличить музыку от других звуков.</p>
+<p>Активный сеанс может продолжаться в фоне и при заблокированном экране. Чтобы выключить микрофон в приложении, нажмите центральную кнопку «Остановить». Уменьшение силы вибрации до нуля не останавливает анализ звука.</p>
+<p>Чтобы отозвать разрешение, откройте «Настройки» → «Конфиденциальность и безопасность» → «Микрофон» и отключите Cinema Rumble. Без этого разрешения вибрация в ответ на звук недоступна.</p>
+<h2>Геймпад и настройки</h2>
+<p>Приложение проверяет подключение геймпада, его название и поддержку вибрации. На геймпад поступают команды вибрации. Приложение не ведёт историю подключений.</p>
+<p>Язык, выбранный режим, параметры вибрации и отметка о просмотре вводных подсказок хранятся на устройстве. Чтобы удалить эти настройки, полностью удалите приложение с устройства. При сгрузке приложения настройки сохраняются.</p>
+<h2>Пробный период и покупки</h2>
+<p>Apple обрабатывает покупки и их восстановление через App Store. Для проверки доступа Cinema Rumble получает через StoreKit сведения о продукте, дате активации пробного периода и статусе покупки, включая её отмену. Приложение проверяет их на устройстве. Разработчик не получает реквизиты карты.</p>
+<p>Удаление приложения не стирает историю покупок в App Store и не запускает пробный период заново. К обработке данных в App Store и на страницах поддержки Apple, которые вы открываете из приложения, применяется <a href="https://www.apple.com/legal/privacy/">политика конфиденциальности Apple</a>.</p>
+<h2>Аналитика и отслеживание</h2>
+<p>У Cinema Rumble нет собственной системы учётных записей. В приложении нет рекламы или сторонних средств аналитики. Оно не отслеживает вас в других приложениях и на сайтах. Разработчик не продаёт ваши данные и не передаёт их рекламодателям.</p>
+<h2>Связь с разработчиком</h2>
+<p>По вопросам конфиденциальности или для удаления переписки напишите разработчику Mikhail Kokrin на <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. Если вы напишете, разработчик получит ваш адрес и содержание письма. Они используются для ответа и хранятся до решения вопроса, если закон не требует более длительного хранения.</p>
+<footer><a href="support.html#ru">Поддержка Cinema Rumble</a></footer>
+</article>
+<article lang="de" id="de" data-label="Sprache" data-suffix=" · Cinema Rumble">
+<h1>Datenschutzrichtlinie</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble wandelt Umgebungsgeräusche in Controller-Vibrationen um. Der Ton bleibt auf deinem Gerät. Die App speichert keine Aufnahmen und sendet keinen Ton an den Entwickler, Apple oder Dritte.</p>
+<h2>Mikrofon</h2><p>Wenn du eine Sitzung startest und den Zugriff erlaubst, analysiert die App den Ton in Echtzeit. Auch Gespräche in der Nähe können erfasst werden. Kurze Tonabschnitte liegen vorübergehend im Arbeitsspeicher. Manche Modi erkennen Musik mit Apples Sound Analysis auf dem Gerät.</p><p>Die Sitzung kann im Hintergrund und bei gesperrtem Bildschirm weiterlaufen. Tippe zum Beenden auf „Stoppen“. Auch bei Stärke null bleibt das Mikrofon aktiv.</p><p>Unter Einstellungen → Datenschutz &amp; Sicherheit → Mikrofon kannst du den Zugriff für Cinema Rumble entziehen. Ohne ihn ist keine tonabhängige Vibration möglich.</p>
+<h2>Controller und Einstellungen</h2><p>Die App prüft Verbindung, Namen und Vibrationsfunktionen des Controllers und sendet Vibrationsbefehle. Sie führt keinen Verbindungsverlauf. Sprache, Modus, Vibrationseinstellungen und der Status der Einführung bleiben auf dem Gerät, bis du die App löschst. Beim Auslagern bleiben sie erhalten.</p>
+<h2>Testphase und Käufe</h2><p>Apple wickelt Käufe und deren Wiederherstellung über den App Store ab. Die App prüft mit StoreKit auf dem Gerät Produkt, Testbeginn und Kaufstatus einschließlich Widerrufen. Der Entwickler erhält keine Kartendaten. Das Löschen der App löscht weder den Kaufverlauf noch startet es die Testphase neu. Für den App Store und Apple-Supportseiten gilt die <a href="https://www.apple.com/legal/privacy/">Datenschutzrichtlinie von Apple</a>.</p>
+<h2>Analyse und Tracking</h2><p>Die App hat keine eigenen Konten, Werbung oder Analysetools von Drittanbietern. Sie verfolgt dich nicht über Apps oder Websites hinweg. Der Entwickler verkauft deine Daten nicht und gibt sie nicht an Werbetreibende weiter.</p>
+<h2>Kontakt</h2><p>Bei Datenschutzfragen oder zur Löschung deiner Nachrichten erreichst du Mikhail Kokrin unter <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. Er nutzt deine Adresse und Nachricht zur Beantwortung und bewahrt sie bis zur Klärung auf, sofern keine längere gesetzliche Frist gilt.</p>
+<footer><a href="support.html#de">Hilfe zu Cinema Rumble</a></footer>
+</article>
+<article lang="es" id="es" data-label="Idioma" data-suffix=" · Cinema Rumble">
+<h1>Política de privacidad</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble convierte el sonido ambiente en vibraciones del mando. El audio se procesa en tu dispositivo. La app no guarda grabaciones ni envía audio al desarrollador, a Apple ni a terceros.</p>
+<h2>Micrófono</h2><p>Cuando inicias una sesión y das permiso, la app analiza el sonido en tiempo real. El micrófono también puede captar conversaciones cercanas. Se mantienen breves fragmentos en memoria temporalmente. Algunos modos detectan música en el dispositivo con Sound Analysis de Apple.</p><p>La sesión puede continuar en segundo plano y con la pantalla bloqueada. Toca «Detener» para finalizarla. Bajar la intensidad a cero deja el micrófono activo.</p><p>Puedes retirar el permiso en Ajustes → Privacidad y seguridad → Micrófono → Cinema Rumble. Sin permiso, el mando no puede vibrar al ritmo del sonido.</p>
+<h2>Mando y preferencias</h2><p>La app comprueba la conexión, el nombre y la capacidad de vibración del mando y le envía órdenes de vibración. No guarda un historial de conexiones. El idioma, el modo, los ajustes y el estado de la introducción se conservan en el dispositivo hasta que eliminas la app. Si solo liberas espacio conservando sus datos, los ajustes permanecen.</p>
+<h2>Prueba y compras</h2><p>Apple gestiona las compras y su restauración en el App Store. Con StoreKit, la app comprueba en el dispositivo el producto, el inicio de la prueba y el estado de la compra, incluidas las revocaciones. El desarrollador no recibe datos de la tarjeta. Eliminar la app no borra el historial de compras ni reinicia la prueba. El App Store y las páginas de soporte de Apple se rigen por la <a href="https://www.apple.com/legal/privacy/">política de privacidad de Apple</a>.</p>
+<h2>Análisis y seguimiento</h2><p>La app no tiene cuentas propias, publicidad ni herramientas de análisis de terceros. No rastrea tu actividad en otras apps o sitios web. El desarrollador no vende tus datos ni los comparte con anunciantes.</p>
+<h2>Contacto</h2><p>Para consultas de privacidad o para solicitar que se borre tu correspondencia, escribe a Mikhail Kokrin a <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. Utiliza tu dirección y mensaje para responder y los conserva hasta resolver la consulta, salvo que la ley exija un plazo mayor.</p>
+<footer><a href="support.html#es">Soporte de Cinema Rumble</a></footer>
+</article>
+<article lang="fr" id="fr" data-label="Langue" data-suffix=" · Cinema Rumble">
+<h1>Politique de confidentialité</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble transforme les sons ambiants en vibrations de la manette. Le son reste sur votre appareil. L’app ne conserve aucun enregistrement et ne transmet aucun son au développeur, à Apple ou à des tiers.</p>
+<h2>Microphone</h2><p>Quand vous lancez une session et autorisez le micro, l’app analyse le son en temps réel. Elle peut aussi capter des conversations à proximité. De courts extraits restent temporairement en mémoire vive. Certains modes détectent la musique sur l’appareil avec Sound Analysis d’Apple.</p><p>La session peut continuer en arrière-plan ou écran verrouillé. Touchez « Arrêter » pour y mettre fin. Le micro reste actif même à une intensité nulle.</p><p>Pour retirer l’autorisation, désactivez Cinema Rumble dans Réglages → Confidentialité et sécurité → Microphone. Sans cette autorisation, le son ne peut pas déclencher de vibrations.</p>
+<h2>Manette et préférences</h2><p>L’app vérifie la connexion, le nom et les capacités de vibration de la manette et lui envoie des commandes de vibration. Elle ne conserve aucun historique de connexion. La langue, le mode, les réglages et l’état de la présentation initiale restent sur l’appareil jusqu’à la suppression de l’app. Décharger l’app conserve ces données.</p>
+<h2>Essai et achats</h2><p>Apple gère les achats et leur restauration via l’App Store. Grâce à StoreKit, l’app vérifie sur l’appareil le produit, le début de l’essai et le statut de l’achat, y compris les révocations. Le développeur ne reçoit pas vos coordonnées bancaires. Supprimer l’app n’efface pas vos achats et ne relance pas l’essai. La <a href="https://www.apple.com/legal/privacy/">politique de confidentialité d’Apple</a> s’applique à l’App Store et aux pages d’assistance Apple.</p>
+<h2>Analyse et suivi</h2><p>L’app ne propose ni compte propre, ni publicité, ni outil d’analyse tiers. Elle ne suit pas votre activité sur d’autres apps ou sites. Le développeur ne vend pas vos données et ne les communique pas aux annonceurs.</p>
+<h2>Contact</h2><p>Pour toute question de confidentialité ou demande de suppression de vos échanges, écrivez à Mikhail Kokrin à <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. Il utilise votre adresse et votre message pour vous répondre et les conserve jusqu’à la résolution de la demande, sauf obligation légale de conservation plus longue.</p>
+<footer><a href="support.html#fr">Assistance Cinema Rumble</a></footer>
+</article>
+<article lang="it" id="it" data-label="Lingua" data-suffix=" · Cinema Rumble">
+<h1>Informativa sulla privacy</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble trasforma i suoni ambientali in vibrazioni del controller. L’audio resta sul dispositivo. L’app non salva registrazioni né invia audio allo sviluppatore, ad Apple o a terzi.</p>
+<h2>Microfono</h2><p>Quando avvii una sessione e autorizzi il microfono, l’app analizza il suono in tempo reale. Può rilevare anche conversazioni vicine. Brevi campioni restano temporaneamente in memoria. Alcune modalità riconoscono la musica sul dispositivo tramite Sound Analysis di Apple.</p><p>La sessione può continuare in background e a schermo bloccato. Tocca “Ferma” per terminarla. Anche con l’intensità a zero il microfono resta attivo.</p><p>Per revocare il permesso, disattiva Cinema Rumble in Impostazioni → Privacy e sicurezza → Microfono. Senza accesso, i suoni non possono attivare la vibrazione.</p>
+<h2>Controller e preferenze</h2><p>L’app verifica connessione, nome e funzioni di vibrazione del controller e invia comandi di vibrazione. Non registra la cronologia delle connessioni. Lingua, modalità, impostazioni e stato della guida iniziale restano sul dispositivo finché non elimini l’app. Se la rimuovi conservando i dati, rimangono anche le preferenze.</p>
+<h2>Prova e acquisti</h2><p>Apple gestisce acquisti e ripristino tramite App Store. Con StoreKit l’app controlla sul dispositivo il prodotto, l’inizio della prova e lo stato dell’acquisto, comprese le revoche. Lo sviluppatore non riceve i dati della carta. Eliminare l’app non cancella la cronologia degli acquisti né riavvia la prova. All’App Store e alle pagine di assistenza Apple si applica l’<a href="https://www.apple.com/legal/privacy/">informativa sulla privacy di Apple</a>.</p>
+<h2>Analisi e tracciamento</h2><p>L’app non ha account propri, pubblicità o strumenti di analisi di terzi. Non traccia la tua attività su altre app o siti. Lo sviluppatore non vende i tuoi dati né li condivide con gli inserzionisti.</p>
+<h2>Contatti</h2><p>Per domande sulla privacy o per chiedere la cancellazione della corrispondenza, scrivi a Mikhail Kokrin all’indirizzo <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. Usa indirizzo e messaggio per risponderti e li conserva fino alla risoluzione della richiesta, salvo obblighi di legge più lunghi.</p>
+<footer><a href="support.html#it">Assistenza Cinema Rumble</a></footer>
+</article>
+<article lang="pt-BR" id="pt-BR" data-label="Idioma" data-suffix=" · Cinema Rumble">
+<h1>Política de privacidade</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">O Cinema Rumble transforma sons do ambiente em vibrações do controle. O áudio fica no dispositivo. O app não salva gravações nem envia áudio ao desenvolvedor, à Apple ou a terceiros.</p>
+<h2>Microfone</h2><p>Ao iniciar uma sessão e permitir o acesso ao microfone, o app analisa o som em tempo real. Conversas próximas também podem ser captadas. Pequenos trechos ficam temporariamente na memória. Alguns modos detectam música no próprio dispositivo com o Sound Analysis da Apple.</p><p>A sessão pode continuar em segundo plano ou com a tela bloqueada. Toque em “Parar” para encerrá-la. Mesmo com a intensidade em zero, o microfone continua ativo.</p><p>Para retirar a permissão, desative o Cinema Rumble em Ajustes → Privacidade e Segurança → Microfone. Sem acesso, o som não aciona a vibração.</p>
+<h2>Controle e preferências</h2><p>O app verifica a conexão, o nome e os recursos de vibração do controle e envia comandos de vibração. Não mantém histórico de conexões. O idioma, o modo, os ajustes e o status da apresentação inicial ficam no dispositivo até você apagar o app. Desinstalar mantendo os dados preserva as preferências.</p>
+<h2>Teste e compras</h2><p>A Apple gerencia as compras e a restauração pela App Store. Com o StoreKit, o app verifica no dispositivo o produto, o início do teste e o status da compra, inclusive revogações. O desenvolvedor não recebe os dados do cartão. Apagar o app não apaga o histórico de compras nem reinicia o teste. A <a href="https://www.apple.com/legal/privacy/">política de privacidade da Apple</a> se aplica à App Store e às páginas de suporte da Apple.</p>
+<h2>Análise e rastreamento</h2><p>O app não tem contas próprias, anúncios ou ferramentas de análise de terceiros. Não rastreia sua atividade em outros apps ou sites. O desenvolvedor não vende seus dados nem os compartilha com anunciantes.</p>
+<h2>Contato</h2><p>Para tirar dúvidas sobre privacidade ou solicitar a exclusão da correspondência, escreva para Mikhail Kokrin em <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. Ele usa seu endereço e sua mensagem para responder e os mantém até resolver a solicitação, a menos que a lei exija um prazo maior.</p>
+<footer><a href="support.html#pt-BR">Suporte do Cinema Rumble</a></footer>
+</article>
+<article lang="zh-Hans" id="zh-Hans" data-label="语言" data-suffix=" · Cinema Rumble">
+<h1>隐私政策</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble 将环境声音转换为手柄振动。音频仅在设备上处理。应用不会保存录音，也不会将音频发送给开发者、Apple 或其他任何人。</p>
+<h2>麦克风</h2><p>当你开始使用并允许访问麦克风后，应用会实时分析声音。麦克风也可能拾取附近的谈话声。短音频片段会暂存在内存中。部分模式通过 Apple 的 Sound Analysis 技术在设备上识别音乐。</p><p>应用在后台或锁屏时仍可继续分析声音。轻点“停止”即可结束。将振动强度调至零不会关闭麦克风。</p><p>若要撤销权限，请前往“设置”→“隐私与安全性”→“麦克风”，关闭 Cinema Rumble 的访问权限。关闭后，手柄无法随声音振动。</p>
+<h2>手柄与偏好设置</h2><p>应用检查手柄的连接状态、名称和振动功能，并向手柄发送振动指令。应用不保存连接历史。语言、所选模式、振动设置以及是否查看过入门指南等信息保存在设备上。删除应用会移除这些信息，仅卸载应用并保留数据则不会。</p>
+<h2>试用与购买</h2><p>Apple 通过 App Store 处理购买和恢复购买。应用使用 StoreKit 在设备上检查产品、试用开始日期和购买状态，包括购买是否已撤销。开发者不会收到银行卡信息。删除应用不会清除购买记录，也不会重新开始试用。App Store 和 Apple 支持页面适用<a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</p>
+<h2>分析与跟踪</h2><p>应用没有独立的账号系统、广告或第三方分析工具，不会跟踪你在其他应用或网站上的活动。开发者不会出售你的数据，也不会与广告商分享。</p>
+<h2>联系开发者</h2><p>如有隐私问题或希望删除往来邮件，请发邮件至 <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a> 联系 Mikhail Kokrin。开发者使用你的邮箱地址和邮件内容回复你，并保留至问题解决，法律要求保存更长时间的情况除外。</p>
+<footer><a href="support.html#zh-Hans">Cinema Rumble 支持</a></footer>
+</article>
+<article lang="ja" id="ja" data-label="言語" data-suffix=" · Cinema Rumble">
+<h1>プライバシーポリシー</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble は周囲の音をコントローラの振動に変換します。音声はデバイス上で処理されます。アプリは録音を保存せず、開発者、Apple、その他の第三者に音声を送信しません。</p>
+<h2>マイク</h2><p>セッションを開始してマイクへのアクセスを許可すると、アプリが音をリアルタイムで解析します。近くの会話が入ることもあります。短い音声データは一時的にメモリに保持されます。一部のモードでは Apple の Sound Analysis を使ってデバイス上で音楽を識別します。</p><p>バックグラウンドや画面ロック中もセッションは続くことがあります。終了するには「停止」をタップします。振動の強さをゼロにしてもマイクは動作を続けます。</p><p>アクセスを取り消すには「設定」→「プライバシーとセキュリティ」→「マイク」で Cinema Rumble をオフにします。許可がないと音に合わせた振動は使えません。</p>
+<h2>コントローラと設定</h2><p>アプリはコントローラの接続状態、名前、振動機能を確認し、振動の指示を送ります。接続履歴は保存しません。言語、選択したモード、振動の設定、初回ガイドの表示状況はデバイスに保存されます。アプリを削除すると設定も消えますが、「Appを取り除く」では残ります。</p>
+<h2>無料体験と購入</h2><p>購入と復元は Apple が App Store を通じて処理します。アプリは StoreKit を使って製品、体験開始日、取り消しを含む購入状況をデバイス上で確認します。開発者にカード情報は渡りません。アプリを削除しても購入履歴は消えず、無料体験もリセットされません。App Store と Apple のサポートページには<a href="https://www.apple.com/legal/privacy/">Apple のプライバシーポリシー</a>が適用されます。</p>
+<h2>分析とトラッキング</h2><p>独自のアカウント、広告、第三者の分析ツールはありません。他のアプリやサイトでの行動を追跡しません。開発者はデータを販売したり、広告主に提供したりしません。</p>
+<h2>お問い合わせ</h2><p>プライバシーに関するご質問やメールの削除依頼は、開発者 Mikhail Kokrin（<a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>）までお寄せください。開発者は返信のためにメールアドレスと本文を使用し、法律でより長い保存期間が定められている場合を除き、問題の解決まで保管します。</p>
+<footer><a href="support.html#ja">Cinema Rumble サポート</a></footer>
+</article>
+<article lang="ko" id="ko" data-label="언어" data-suffix=" · Cinema Rumble">
+<h1>개인정보 처리방침</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble은 주변 소리를 컨트롤러 진동으로 변환합니다. 오디오는 기기에서만 처리됩니다. 앱은 녹음 파일을 저장하거나 개발자, Apple 또는 제삼자에게 오디오를 전송하지 않습니다.</p>
+<h2>마이크</h2><p>세션을 시작하고 마이크 접근을 허용하면 앱이 소리를 실시간으로 분석합니다. 주변 대화도 마이크에 들어올 수 있습니다. 짧은 오디오 샘플은 메모리에 일시적으로 보관됩니다. 일부 모드에서는 Apple의 Sound Analysis로 기기에서 음악을 감지합니다.</p><p>백그라운드나 화면이 잠긴 상태에서도 세션이 계속될 수 있습니다. 종료하려면 ‘중지’ 버튼을 누르세요. 진동 강도를 0으로 낮춰도 마이크는 계속 작동합니다.</p><p>권한을 철회하려면 설정 → 개인정보 보호 및 보안 → 마이크에서 Cinema Rumble을 끄세요. 권한이 없으면 소리에 맞춘 진동을 사용할 수 없습니다.</p>
+<h2>컨트롤러 및 설정</h2><p>앱은 컨트롤러의 연결 상태, 이름, 진동 지원 여부를 확인하고 진동 명령을 보냅니다. 연결 기록은 저장하지 않습니다. 언어, 선택한 모드, 진동 설정 및 시작 안내 확인 여부는 기기에 저장됩니다. 앱을 삭제하면 설정도 사라지지만 앱 정리하기를 사용하면 유지됩니다.</p>
+<h2>체험 및 구입</h2><p>구입과 복원은 Apple이 App Store를 통해 처리합니다. 앱은 StoreKit을 사용해 기기에서 제품, 체험 시작일, 취소를 포함한 구입 상태를 확인합니다. 개발자는 카드 정보를 받지 않습니다. 앱을 삭제해도 구입 내역은 지워지지 않으며 체험 기간도 초기화되지 않습니다. App Store와 Apple 지원 페이지에는 <a href="https://www.apple.com/legal/privacy/">Apple 개인정보 처리방침</a>이 적용됩니다.</p>
+<h2>분석 및 추적</h2><p>별도 계정, 광고 또는 타사 분석 도구가 없습니다. 다른 앱이나 웹사이트에서 사용자 활동을 추적하지 않습니다. 개발자는 데이터를 판매하거나 광고주와 공유하지 않습니다.</p>
+<h2>문의</h2><p>개인정보 관련 문의나 이메일 삭제 요청은 개발자 Mikhail Kokrin에게 <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a> 주소로 보내세요. 개발자는 답변을 위해 이메일 주소와 내용을 사용하며 법에서 더 긴 보관 기간을 요구하지 않는 한 문의가 해결될 때까지 보관합니다.</p>
+<footer><a href="support.html#ko">Cinema Rumble 지원</a></footer>
+</article>
+<article lang="tr" id="tr" data-label="Dil" data-suffix=" · Cinema Rumble">
+<h1>Gizlilik Politikası</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble çevredeki sesleri oyun kumandasında titreşime dönüştürür. Ses cihazınızda kalır. Uygulama ses kaydı saklamaz ve geliştiriciye, Apple’a veya başkalarına ses göndermez.</p>
+<h2>Mikrofon</h2><p>Oturumu başlatıp izin verdiğinizde uygulama sesi anlık olarak analiz eder. Mikrofon yakındaki konuşmaları da algılayabilir. Kısa ses örnekleri geçici olarak bellekte tutulur. Bazı modlar müziği cihazda algılamak için Apple’ın Sound Analysis teknolojisini kullanır.</p><p>Oturum arka planda ve ekran kilitliyken devam edebilir. Bitirmek için “Durdur” düğmesine dokunun. Şiddeti sıfıra indirseniz bile mikrofon çalışmaya devam eder.</p><p>İzni geri almak için Ayarlar → Gizlilik ve Güvenlik → Mikrofon bölümünde Cinema Rumble’ı kapatın. İzin olmadan sese bağlı titreşim çalışmaz.</p>
+<h2>Kumanda ve tercihler</h2><p>Uygulama kumandanın bağlantısını, adını ve titreşim desteğini kontrol eder ve titreşim komutları gönderir. Bağlantı geçmişi tutmaz. Dil, mod, titreşim ayarları ve tanıtımın görüntülenip görüntülenmediği siz uygulamayı silene kadar cihazda kalır. Uygulamayı verilerini koruyarak kaldırmak ayarları silmez.</p>
+<h2>Deneme ve satın alma</h2><p>Satın alma ve geri yükleme işlemlerini App Store üzerinden Apple yönetir. Uygulama StoreKit ile ürünü, deneme başlangıcını ve iptaller dahil satın alma durumunu cihazda kontrol eder. Geliştirici kart bilgilerini almaz. Uygulamayı silmek satın alma geçmişini silmez veya denemeyi yeniden başlatmaz. App Store ve Apple destek sayfalarında <a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a> geçerlidir.</p>
+<h2>Analiz ve takip</h2><p>Uygulamada ayrı hesap, reklam veya üçüncü taraf analiz aracı yoktur. Diğer uygulama ve sitelerdeki etkinliğinizi takip etmez. Geliştirici verilerinizi satmaz veya reklamverenlerle paylaşmaz.</p>
+<h2>İletişim</h2><p>Gizlilik soruları veya yazışmalarınızın silinmesi için <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a> adresinden Mikhail Kokrin’e ulaşın. Geliştirici adresinizi ve mesajınızı yanıt vermek için kullanır ve yasalar daha uzun süre gerektirmedikçe talebiniz çözülene kadar saklar.</p>
+<footer><a href="support.html#tr">Cinema Rumble Desteği</a></footer>
+</article>
+<article lang="pl" id="pl" data-label="Język" data-suffix=" · Cinema Rumble">
+<h1>Polityka prywatności</h1><time datetime="2026-12-29">2026-12-29</time><p class="intro">Cinema Rumble zamienia dźwięki otoczenia na wibracje kontrolera. Dźwięk pozostaje na urządzeniu. Aplikacja nie zapisuje nagrań ani nie wysyła dźwięku do twórcy, Apple ani innych podmiotów.</p>
+<h2>Mikrofon</h2><p>Po rozpoczęciu sesji i udzieleniu zgody aplikacja analizuje dźwięk na bieżąco. Mikrofon może też wychwycić pobliskie rozmowy. Krótkie próbki są tymczasowo przechowywane w pamięci operacyjnej. Niektóre tryby rozpoznają muzykę na urządzeniu za pomocą technologii Sound Analysis firmy Apple.</p><p>Sesja może trwać w tle i przy zablokowanym ekranie. Aby ją zakończyć, stuknij „Zatrzymaj”. Zmniejszenie siły do zera nie wyłącza mikrofonu.</p><p>Aby cofnąć zgodę, wyłącz Cinema Rumble w Ustawieniach → Prywatność i ochrona → Mikrofon. Bez dostępu dźwięk nie wywoła wibracji.</p>
+<h2>Kontroler i ustawienia</h2><p>Aplikacja sprawdza połączenie, nazwę i obsługę wibracji kontrolera oraz wysyła polecenia wibracji. Nie zapisuje historii połączeń. Język, tryb, ustawienia wibracji i informacja o wyświetleniu wprowadzenia pozostają na urządzeniu do usunięcia aplikacji. Odinstalowanie z zachowaniem danych nie usuwa ustawień.</p>
+<h2>Okres próbny i zakupy</h2><p>Apple obsługuje zakupy i ich odtwarzanie w App Store. Za pomocą StoreKit aplikacja sprawdza na urządzeniu produkt, początek okresu próbnego i stan zakupu, w tym cofnięcie uprawnień. Twórca nie otrzymuje danych karty. Usunięcie aplikacji nie kasuje historii zakupów ani nie odnawia okresu próbnego. W App Store i na stronach wsparcia Apple obowiązuje <a href="https://www.apple.com/legal/privacy/">polityka prywatności Apple</a>.</p>
+<h2>Analityka i śledzenie</h2><p>Aplikacja nie ma własnych kont, reklam ani zewnętrznych narzędzi analitycznych. Nie śledzi aktywności w innych aplikacjach i witrynach. Twórca nie sprzedaje danych ani nie udostępnia ich reklamodawcom.</p>
+<h2>Kontakt</h2><p>Pytania dotyczące prywatności i prośby o usunięcie korespondencji wyślij do twórcy aplikacji (Mikhail Kokrin) na adres <a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>. Twórca używa adresu i wiadomości do udzielenia odpowiedzi i przechowuje je do rozwiązania sprawy, chyba że prawo wymaga dłuższego okresu.</p>
+<footer><a href="support.html#pl">Pomoc Cinema Rumble</a></footer>
 </article>
 </main>
-</body>
-</html>
+<script>
+const picker = document.querySelector('select');
+const pages = [...document.querySelectorAll('article')];
+function match(code) {
+  const tag = code.toLowerCase().split('-')[0];
+  return pages.find(page => page.lang.toLowerCase().split('-')[0] === tag);
+}
+function render() {
+  const active = match(location.hash.slice(1)) ||
+    (navigator.languages || [navigator.language]).map(match).find(Boolean) || pages[0];
+  for (const page of pages) page.hidden = page !== active;
+  picker.value = active.lang;
+  picker.setAttribute('aria-label', active.dataset.label);
+  document.documentElement.lang = active.lang;
+  document.title = active.querySelector('h1').textContent + (active.dataset.suffix || '');
+  picker.hidden = false;
+}
+picker.onchange = () => { location.hash = picker.value; };
+window.addEventListener('hashchange', render);
+window.addEventListener('languagechange', render);
+render();
+</script>
+</body></html>

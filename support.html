@@ -13,7 +13,7 @@ header {display:flex;align-items:center;justify-content:space-between;flex-wrap:
 strong {color:white}
 svg {vertical-align:middle;margin-right:.55rem;color:#ff9754}
 a {color:#ffac76;text-underline-offset:.2em;overflow-wrap:anywhere}
-a:focus-visible {outline:2px solid currentColor;outline-offset:4px}
+select:focus-visible,a:focus-visible {outline:2px solid currentColor;outline-offset:4px}
 h1,h2 {line-height:1.15;color:#fff;text-wrap:balance}
 h1 {font-size:clamp(1.65rem,6vw,3rem);letter-spacing:-.035em;margin:2rem 0 .6rem;overflow-wrap:anywhere;hyphens:auto}
 h2 {font-size:1.3rem;margin:2rem 0 .5rem}
@@ -29,61 +29,16 @@ footer {margin-top:2rem}
 .intro a {font-weight:600}
 
 .intro {padding:1rem 1.2rem;background:#262220;border-left:3px solid #ff9754;margin:1.6rem 0}
-#ru {display:none}
-#ru:target {display:block}
-#ru:target ~ #en {display:none}
-</style>
-</head>
-<body>
-<main>
-<article id="ru" lang="ru">
-<header><strong><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M2 12v4m6-9v14m6-19v24m6-18v12m6-8v4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Cinema Rumble</strong><a href="#en" lang="en">English</a></header>
-<h1>Поддержка Cinema Rumble</h1>
-<div class="intro">
-<p>Нужна помощь? Напишите нам. Укажите модель iPhone, версию iOS, модель геймпада и что происходило перед сбоем. Отправлять записи звука или платёжные данные не нужно.</p>
-<a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>
-</div>
-<h2>Частые вопросы</h2>
-<details open>
-<summary>Какие геймпады подходят?</summary>
-<p>Cinema Rumble поддерживает DualSense для PS5 и беспроводной геймпад Xbox Series X/S. Для вибрации геймпад подключается к iPhone. Если вы играете на консоли или ПК, используйте для вибрации второй геймпад.</p>
-</details>
-<details>
-<summary>Как подключить геймпад к iPhone?</summary>
-<p>На iPhone откройте «Настройки» → Bluetooth и включите Bluetooth. Переведите геймпад в режим сопряжения.</p>
-<p><strong>DualSense.</strong> Отсоедините USB-кабель и выключите геймпад. Зажмите PS и Create слева от сенсорной панели, пока световая полоса не начнёт мигать.</p>
-<p><strong>Xbox Series X/S.</strong> Включите геймпад кнопкой Xbox. Удерживайте кнопку Pair рядом с USB-разъёмом, пока кнопка Xbox не начнёт быстро мигать.</p>
-<p>Выберите геймпад в списке Bluetooth на iPhone. Дождитесь статуса «Подключено» и вернитесь в Cinema Rumble.</p>
-</details>
-<details>
-<summary>Геймпад подключён, но вибрации нет. Что делать?</summary>
-<ol>
-<li>Установите силу вибрации выше нуля. В настройках вибрации откройте «Параметры» и нажмите «Проверить вибрацию». Для теста микрофон не нужен.</li>
-<li>Если импульса нет, проверьте заряд геймпада, переподключите его по Bluetooth и повторите тест.</li>
-<li>Если тест сработал, нажмите «Включить вибрацию», проверьте доступ к микрофону и убедитесь, что пробный период или полная версия активны.</li>
-<li>Включите звук через динамики рядом с iPhone. Звук в наушниках может быть не слышен микрофону. Для тихих сцен увеличьте чувствительность.</li>
-</ol>
-<p>После разрыва соединения подключите геймпад заново и снова нажмите «Включить вибрацию».</p>
-</details>
-<details>
-<summary>Зачем нужен микрофон и как его выключить?</summary>
-<p>Приложение анализирует звук вокруг iPhone и превращает его в вибрацию. Звук обрабатывается на устройстве. Приложение не сохраняет и не отправляет аудиозаписи.</p>
-<p>Сеанс может продолжаться при заблокированном экране. Чтобы завершить его, нажмите «Остановить». При нулевой силе вибрации микрофон продолжает работать.</p>
-<p>Изменить разрешение можно в «Настройках» iPhone → «Конфиденциальность и безопасность» → «Микрофон» → Cinema Rumble.</p>
-</details>
-<details>
-<summary>Что будет через семь дней?</summary>
-<p>Пробный период заканчивается автоматически. Деньги не списываются. Чтобы продолжить использовать вибрацию от звука, можно купить полную версию один раз. Подписки нет.</p>
-</details>
-<details>
-<summary>Как восстановить покупку?</summary>
-<p>Убедитесь, что в App Store вы вошли в тот же Аккаунт Apple, с которым совершили покупку. В Cinema Rumble откройте меню «…» и нажмите «Восстановить покупки». Если в меню указан статус доступа, кнопка восстановления также есть на экране покупки.</p>
-<p>Восстановление не запускает пробный период заново. Если покупка не появилась, <a href="https://support.apple.com/ru-ru/108096">проверьте рекомендации Apple</a> или напишите нам.</p>
-</details>
-<footer><a href="./#ru">Политика конфиденциальности</a></footer>
-</article>
-<article id="en">
-<header><strong><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M2 12v4m6-9v14m6-19v24m6-18v12m6-8v4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Cinema Rumble</strong><a href="#ru" lang="ru">Русский</a></header>
+
+select {font:inherit;color:white;background:#242529;border:1px solid #626268;border-radius:.7rem;min-height:44px;max-width:100%;padding:.45rem .6rem}
+article {scroll-margin-top:12rem;overflow-wrap:anywhere}
+footer {border-top:1px solid #454548;padding-top:1.2rem;margin-top:2rem}
+details+footer {border:0;padding:0}
+noscript a {display:inline-block;margin:.4rem}
+</style></head><body><main>
+<header><strong><svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M2 12v4m6-9v14m6-19v24m6-18v12m6-8v4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>Cinema Rumble</strong><select hidden><option lang="en" value="en">English</option><option lang="ru" value="ru">Русский</option><option lang="de" value="de">Deutsch</option><option lang="es" value="es">Español</option><option lang="fr" value="fr">Français</option><option lang="it" value="it">Italiano</option><option lang="pt-BR" value="pt-BR">Português (Brasil)</option><option lang="zh-Hans" value="zh-Hans">简体中文</option><option lang="ja" value="ja">日本語</option><option lang="ko" value="ko">한국어</option><option lang="tr" value="tr">Türkçe</option><option lang="pl" value="pl">Polski</option></select></header>
+<noscript><a lang="en" href="#en">English</a><a lang="ru" href="#ru">Русский</a><a lang="de" href="#de">Deutsch</a><a lang="es" href="#es">Español</a><a lang="fr" href="#fr">Français</a><a lang="it" href="#it">Italiano</a><a lang="pt-BR" href="#pt-BR">Português (Brasil)</a><a lang="zh-Hans" href="#zh-Hans">简体中文</a><a lang="ja" href="#ja">日本語</a><a lang="ko" href="#ko">한국어</a><a lang="tr" href="#tr">Türkçe</a><a lang="pl" href="#pl">Polski</a></noscript>
+<article lang="en" id="en" data-label="Language" data-suffix="">
 <h1>Cinema Rumble Support</h1>
 <div class="intro">
 <p>Need help? Email us with your iPhone model, iOS version, controller model, and what happened just before the issue. Please leave out audio recordings and payment details.</p>
@@ -126,8 +81,184 @@ footer {margin-top:2rem}
 <p>Sign in to the App Store with the same Apple Account you used for the purchase. Open the … menu in Cinema Rumble and tap Restore purchases. If the menu shows your access status instead, you can also find Restore purchases on the purchase screen.</p>
 <p>Restoring does not restart the trial. If your purchase is still missing, <a href="https://support.apple.com/en-us/108096">check Apple’s troubleshooting guide</a> or email us.</p>
 </details>
-<footer><a href="./">Privacy Policy</a></footer>
+<footer><a href="index.html#en">Privacy Policy</a></footer>
+</article>
+<article lang="ru" id="ru" data-label="Язык" data-suffix="">
+<h1>Поддержка Cinema Rumble</h1>
+<div class="intro">
+<p>Нужна помощь? Напишите нам. Укажите модель iPhone, версию iOS, модель геймпада и что происходило перед сбоем. Отправлять записи звука или платёжные данные не нужно.</p>
+<a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a>
+</div>
+<h2>Частые вопросы</h2>
+<details open>
+<summary>Какие геймпады подходят?</summary>
+<p>Cinema Rumble поддерживает DualSense для PS5 и беспроводной геймпад Xbox Series X/S. Для вибрации геймпад подключается к iPhone. Если вы играете на консоли или ПК, используйте для вибрации второй геймпад.</p>
+</details>
+<details>
+<summary>Как подключить геймпад к iPhone?</summary>
+<p>На iPhone откройте «Настройки» → Bluetooth и включите Bluetooth. Переведите геймпад в режим сопряжения.</p>
+<p><strong>DualSense.</strong> Отсоедините USB-кабель и выключите геймпад. Зажмите PS и Create слева от сенсорной панели, пока световая полоса не начнёт мигать.</p>
+<p><strong>Xbox Series X/S.</strong> Включите геймпад кнопкой Xbox. Удерживайте кнопку Pair рядом с USB-разъёмом, пока кнопка Xbox не начнёт быстро мигать.</p>
+<p>Выберите геймпад в списке Bluetooth на iPhone. Дождитесь статуса «Подключено» и вернитесь в Cinema Rumble.</p>
+</details>
+<details>
+<summary>Геймпад подключён, но вибрации нет. Что делать?</summary>
+<ol>
+<li>Установите силу вибрации выше нуля. В настройках вибрации откройте «Параметры» и нажмите «Проверить вибрацию». Для теста микрофон не нужен.</li>
+<li>Если импульса нет, проверьте заряд геймпада, переподключите его по Bluetooth и повторите тест.</li>
+<li>Если тест сработал, нажмите «Включить вибрацию», проверьте доступ к микрофону и убедитесь, что пробный период или полная версия активны.</li>
+<li>Включите звук через динамики рядом с iPhone. Звук в наушниках может быть не слышен микрофону. Для тихих сцен увеличьте чувствительность.</li>
+</ol>
+<p>После разрыва соединения подключите геймпад заново и снова нажмите «Включить вибрацию».</p>
+</details>
+<details>
+<summary>Зачем нужен микрофон и как его выключить?</summary>
+<p>Приложение анализирует звук вокруг iPhone и превращает его в вибрацию. Звук обрабатывается на устройстве. Приложение не сохраняет и не отправляет аудиозаписи.</p>
+<p>Сеанс может продолжаться при заблокированном экране. Чтобы завершить его, нажмите «Остановить». При нулевой силе вибрации микрофон продолжает работать.</p>
+<p>Изменить разрешение можно в «Настройках» iPhone → «Конфиденциальность и безопасность» → «Микрофон» → Cinema Rumble.</p>
+</details>
+<details>
+<summary>Что будет через семь дней?</summary>
+<p>Пробный период заканчивается автоматически. Деньги не списываются. Чтобы продолжить использовать вибрацию от звука, можно купить полную версию один раз. Подписки нет.</p>
+</details>
+<details>
+<summary>Как восстановить покупку?</summary>
+<p>Убедитесь, что в App Store вы вошли в тот же Аккаунт Apple, с которым совершили покупку. В Cinema Rumble откройте меню «…» и нажмите «Восстановить покупки». Если в меню указан статус доступа, кнопка восстановления также есть на экране покупки.</p>
+<p>Восстановление не запускает пробный период заново. Если покупка не появилась, <a href="https://support.apple.com/ru-ru/108096">проверьте рекомендации Apple</a> или напишите нам.</p>
+</details>
+<footer><a href="index.html#ru">Политика конфиденциальности</a></footer>
+</article>
+<article lang="de" id="de" data-label="Sprache" data-suffix="">
+<h1>Hilfe zu Cinema Rumble</h1><div class="intro"><p>Schreib uns dein iPhone-Modell, die iOS-Version, den Controller und die Schritte vor dem Fehler. Bitte keine Tonaufnahmen oder Zahlungsdaten senden.</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>Häufige Fragen</h2>
+<details open><summary>Welche Controller werden unterstützt?</summary><p>Nur <strong>DualSense</strong> und <strong>Xbox Series X/S</strong> werden unterstützt. Verbinde den Controller per Bluetooth mit dem iPhone. Nutze am PC oder an der Konsole einen zweiten Controller für die Vibration.</p></details>
+<details><summary>Controller verbinden</summary><p>Öffne auf dem iPhone <strong>Einstellungen → Bluetooth</strong>. Aktiviere Bluetooth und lass diese Seite geöffnet.</p><p><strong>DualSense</strong> · Ziehe das USB-Kabel ab. Ist der Controller an, halte <strong>PS</strong> gedrückt, bis er sich ausschaltet. Halte <strong>PS</strong> und <strong>Create</strong> gedrückt, bis die Leuchtleiste blinkt. Create ist links vom Touchpad.</p><p>Schalte den <strong>Xbox Series X/S</strong>-Controller mit der <strong>Xbox</strong>-Taste ein. Halte <strong>Pair</strong> oben neben dem USB-Anschluss einige Sekunden gedrückt, bis die Xbox-Taste schnell blinkt.</p><p>Wähle <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> auf dem iPhone. Sobald „Verbunden“ erscheint, kehre zu Cinema Rumble zurück.</p><p>Fehlt der Controller, prüfe den Akku, halte ihn näher ans iPhone und versuche es erneut.</p></details>
+<details><summary>Warum vibriert der Controller nicht?</summary><ol><li>Stelle die Stärke über null und tippe unter Regler auf „Vibration testen“. Dafür brauchst du kein Mikrofon. Bleibt der Impuls aus, prüfe den Akku und verbinde den Controller erneut.</li><li>Tippe auf „Vibration starten“ und erlaube den Mikrofonzugriff.</li><li>Prüfe, ob die Testphase oder Vollversion aktiv ist. Spiele Ton über Lautsprecher in der Nähe des iPhone ab. Kopfhörer sind eventuell zu leise. Erhöhe bei Bedarf die Empfindlichkeit. Starte nach einem Verbindungsabbruch erneut.</li></ol></details>
+<details><summary>Mikrofon</summary><p>Cinema Rumble wandelt Umgebungsgeräusche in Controller-Vibrationen um. Der Ton bleibt auf deinem Gerät. Die App speichert keine Aufnahmen und sendet keinen Ton an den Entwickler, Apple oder Dritte.</p><p>Die Sitzung kann im Hintergrund und bei gesperrtem Bildschirm weiterlaufen. Tippe zum Beenden auf „Stoppen“. Auch bei Stärke null bleibt das Mikrofon aktiv.</p><p>Unter Einstellungen → Datenschutz &amp; Sicherheit → Mikrofon kannst du den Zugriff für Cinema Rumble entziehen. Ohne ihn ist keine tonabhängige Vibration möglich.</p></details>
+<details><summary>Was passiert nach sieben Tagen?</summary><p>Teste alle vier Modi 7 Tage kostenlos. Danach ist für die Vibration zum Ton ein Kauf erforderlich. Kein Abo, keine automatische Abbuchung. Schalte alle vier Vibrationsmodi mit einem Kauf dauerhaft frei.</p></details>
+<details><summary>Käufe wiederherstellen</summary><p>Melde dich im App Store mit dem Apple Account des Kaufs an. Tippe im Menü „…“ oder auf der Kaufseite auf „Käufe wiederherstellen“. Die Testphase beginnt dadurch nicht erneut.</p></details>
+
+<footer><a href="index.html#de">Datenschutzrichtlinie</a></footer>
+</article>
+<article lang="es" id="es" data-label="Idioma" data-suffix="">
+<h1>Soporte de Cinema Rumble</h1><div class="intro"><p>Indica el modelo de iPhone, la versión de iOS, el mando y los pasos previos al problema. No envíes grabaciones ni datos de pago.</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>Preguntas frecuentes</h2>
+<details open><summary>¿Qué mandos son compatibles?</summary><p>Solo se admiten <strong>DualSense</strong> y <strong>Xbox Series X/S</strong>. Conecta el mando al iPhone por Bluetooth. En PC o consola, usa un segundo mando para la vibración.</p></details>
+<details><summary>Conectar un mando</summary><p>En el iPhone abre <strong>Ajustes → Bluetooth</strong>. Activa Bluetooth y deja esta pantalla abierta.</p><p><strong>DualSense</strong> · Desconecta el cable USB. Si el mando está encendido, mantén pulsado <strong>PS</strong> hasta que se apague. Mantén pulsados <strong>PS</strong> y <strong>Create</strong> hasta que parpadee la barra luminosa. Create está a la izquierda del panel táctil.</p><p>Pulsa <strong>Xbox</strong> para encender el mando <strong>Xbox Series X/S</strong>. Mantén pulsado <strong>Pair</strong> junto al puerto USB superior unos segundos hasta que el botón Xbox parpadee rápido.</p><p>Selecciona <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> en el iPhone. Cuando veas «Conectado», vuelve a Cinema Rumble.</p><p>Si no aparece, comprueba la batería, acerca el mando al iPhone y vuelve a intentarlo.</p></details>
+<details><summary>¿Por qué no vibra el mando?</summary><ol><li>Sube la intensidad por encima de cero y toca «Probar vibración» en «Parámetros». La prueba funciona sin micrófono. Si no notas un impulso, comprueba la batería y vuelve a conectar el mando.</li><li>Toca «Activar vibración» y permite el acceso al micrófono.</li><li>Comprueba que la prueba o la versión completa esté activa. Usa altavoces cerca del iPhone. El micrófono podría no captar los auriculares. Aumenta la sensibilidad si hace falta. Si se corta la conexión, vuelve a iniciar la vibración tras reconectar el mando.</li></ol></details>
+<details><summary>Micrófono</summary><p>Cinema Rumble convierte el sonido ambiente en vibraciones del mando. El audio se procesa en tu dispositivo. La app no guarda grabaciones ni envía audio al desarrollador, a Apple ni a terceros.</p><p>La sesión puede continuar en segundo plano y con la pantalla bloqueada. Toca «Detener» para finalizarla. Bajar la intensidad a cero deja el micrófono activo.</p><p>Puedes retirar el permiso en Ajustes → Privacidad y seguridad → Micrófono → Cinema Rumble. Sin permiso, el mando no puede vibrar al ritmo del sonido.</p></details>
+<details><summary>¿Qué pasa después de siete días?</summary><p>Prueba los cuatro modos gratis durante 7 días. Después tendrás que comprar la app para que el mando vibre con el sonido. Sin suscripción ni cargos automáticos. Desbloquea los cuatro modos de vibración para siempre con una sola compra.</p></details>
+<details><summary>Restaurar compras</summary><p>Usa en el App Store la misma cuenta de Apple con la que compraste la app. Toca «Restaurar compras» en el menú «…» o en la pantalla de compra. La prueba no se reinicia.</p></details>
+
+<footer><a href="index.html#es">Política de privacidad</a></footer>
+</article>
+<article lang="fr" id="fr" data-label="Langue" data-suffix="">
+<h1>Assistance Cinema Rumble</h1><div class="intro"><p>Précisez le modèle d’iPhone, la version d’iOS, la manette et les étapes qui ont précédé le problème. N’envoyez ni enregistrement audio ni données de paiement.</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>Questions fréquentes</h2>
+<details open><summary>Quelles manettes sont compatibles ?</summary><p>Seules les manettes <strong>DualSense</strong> et <strong>Xbox Series X/S</strong> sont compatibles. Connectez la manette à l’iPhone en Bluetooth. Sur PC ou console, utilisez une deuxième manette pour les vibrations.</p></details>
+<details><summary>Connecter une manette</summary><p>Sur l’iPhone, ouvrez <strong>Réglages → Bluetooth</strong>. Activez le Bluetooth et laissez cet écran ouvert.</p><p><strong>DualSense</strong> · Débranchez le câble USB. Si la manette est allumée, maintenez <strong>PS</strong> jusqu’à son extinction. Maintenez <strong>PS</strong> et <strong>Create</strong> jusqu’à ce que la barre lumineuse clignote. Create est à gauche du pavé tactile.</p><p>Appuyez sur <strong>Xbox</strong> pour allumer la manette <strong>Xbox Series X/S</strong>. Maintenez <strong>Pair</strong> en haut près du port USB quelques secondes jusqu’à ce que le bouton Xbox clignote vite.</p><p>Sélectionnez <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> sur l’iPhone. Une fois la connexion établie, revenez à Cinema Rumble.</p><p>Si la manette n’apparaît pas, vérifiez la batterie, rapprochez-la de l’iPhone et réessayez.</p></details>
+<details><summary>Pourquoi ma manette ne vibre-t-elle pas ?</summary><ol><li>Réglez l’intensité au-dessus de zéro. Dans « Paramètres », touchez « Tester la vibration ». Ce test fonctionne sans micro. Sans impulsion, vérifiez la batterie et reconnectez la manette.</li><li>Touchez « Activer la vibration » et autorisez l’accès au micro.</li><li>Vérifiez que l’essai ou la version complète est actif. Utilisez des enceintes près de l’iPhone. Le micro risque de ne pas capter le son des écouteurs. Augmentez la sensibilité si nécessaire. Après une déconnexion, reconnectez la manette et relancez la vibration.</li></ol></details>
+<details><summary>Microphone</summary><p>Cinema Rumble transforme les sons ambiants en vibrations de la manette. Le son reste sur votre appareil. L’app ne conserve aucun enregistrement et ne transmet aucun son au développeur, à Apple ou à des tiers.</p><p>La session peut continuer en arrière-plan ou écran verrouillé. Touchez « Arrêter » pour y mettre fin. Le micro reste actif même à une intensité nulle.</p><p>Pour retirer l’autorisation, désactivez Cinema Rumble dans Réglages → Confidentialité et sécurité → Microphone. Sans cette autorisation, le son ne peut pas déclencher de vibrations.</p></details>
+<details><summary>Que se passe-t-il après sept jours ?</summary><p>Essayez les quatre modes gratuitement pendant 7 jours. Ensuite, un achat sera nécessaire pour que la manette vibre au rythme du son. Sans abonnement ni débit automatique. Un seul achat débloque définitivement les quatre modes de vibration.</p></details>
+<details><summary>Restaurer les achats</summary><p>Utilisez le même compte Apple que lors de l’achat dans l’App Store. Touchez « Restaurer les achats » dans le menu « … » ou sur l’écran d’achat. L’essai ne redémarre pas.</p></details>
+
+<footer><a href="index.html#fr">Politique de confidentialité</a></footer>
+</article>
+<article lang="it" id="it" data-label="Lingua" data-suffix="">
+<h1>Assistenza Cinema Rumble</h1><div class="intro"><p>Indica il modello di iPhone, la versione di iOS, il controller e i passaggi precedenti al problema. Non inviare registrazioni o dati di pagamento.</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>Domande frequenti</h2>
+<details open><summary>Quali controller sono compatibili?</summary><p>Sono supportati solo <strong>DualSense</strong> e <strong>Xbox Series X/S</strong>. Collega il controller a iPhone via Bluetooth. Su PC o console usa un secondo controller per la vibrazione.</p></details>
+<details><summary>Collega controller</summary><p>Su iPhone apri <strong>Impostazioni → Bluetooth</strong>. Attiva il Bluetooth e lascia aperta la schermata.</p><p><strong>DualSense</strong> · Scollega il cavo USB. Se il controller è acceso, tieni premuto <strong>PS</strong> finché si spegne. Tieni premuti <strong>PS</strong> e <strong>Create</strong> finché la barra luminosa lampeggia. Create è a sinistra del touchpad.</p><p>Premi <strong>Xbox</strong> per accendere il controller <strong>Xbox Series X/S</strong>. Tieni premuto <strong>Pair</strong> in alto accanto alla porta USB per qualche secondo finché il pulsante Xbox lampeggia rapidamente.</p><p>Seleziona <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> su iPhone. Attendi la connessione e torna a Cinema Rumble.</p><p>Se il controller non appare, controlla la batteria, avvicinalo a iPhone e riprova.</p></details>
+<details><summary>Perché il controller non vibra?</summary><ol><li>Imposta l’intensità sopra lo zero e tocca “Prova vibrazione” in “Parametri”. Il test funziona senza microfono. Se non senti l’impulso, controlla la batteria e ricollega il controller.</li><li>Tocca “Attiva vibrazione” e consenti l’accesso al microfono.</li><li>Verifica che la prova o la versione completa sia attiva. Usa altoparlanti vicini all’iPhone. Il microfono potrebbe non captare le cuffie. Se necessario aumenta la sensibilità. Dopo una disconnessione ricollega il controller e riavvia la vibrazione.</li></ol></details>
+<details><summary>Microfono</summary><p>Cinema Rumble trasforma i suoni ambientali in vibrazioni del controller. L’audio resta sul dispositivo. L’app non salva registrazioni né invia audio allo sviluppatore, ad Apple o a terzi.</p><p>La sessione può continuare in background e a schermo bloccato. Tocca “Ferma” per terminarla. Anche con l’intensità a zero il microfono resta attivo.</p><p>Per revocare il permesso, disattiva Cinema Rumble in Impostazioni → Privacy e sicurezza → Microfono. Senza accesso, i suoni non possono attivare la vibrazione.</p></details>
+<details><summary>Cosa succede dopo sette giorni?</summary><p>Prova gratis le quattro modalità per 7 giorni. Poi servirà un acquisto per far vibrare il controller con il suono. Nessun abbonamento o addebito automatico. Sblocca per sempre tutte e quattro le modalità di vibrazione con un solo acquisto.</p></details>
+<details><summary>Ripristina acquisti</summary><p>Accedi all’App Store con lo stesso Apple Account usato per l’acquisto. Tocca “Ripristina acquisti” nel menu “…” o nella schermata di acquisto. La prova non riparte.</p></details>
+
+<footer><a href="index.html#it">Informativa sulla privacy</a></footer>
+</article>
+<article lang="pt-BR" id="pt-BR" data-label="Idioma" data-suffix="">
+<h1>Suporte do Cinema Rumble</h1><div class="intro"><p>Informe o modelo do iPhone, a versão do iOS, o modelo do controle e o que aconteceu antes do problema. Não envie gravações nem dados de pagamento.</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>Perguntas frequentes</h2>
+<details open><summary>Quais controles são compatíveis?</summary><p>Apenas <strong>DualSense</strong> e <strong>Xbox Series X/S</strong> são compatíveis. Conecte o controle ao iPhone por Bluetooth. No PC ou console, use um segundo controle para a vibração.</p></details>
+<details><summary>Conectar controle</summary><p>No iPhone, abra <strong>Ajustes → Bluetooth</strong>. Ative o Bluetooth e mantenha essa tela aberta.</p><p><strong>DualSense</strong> · Desconecte o cabo USB. Se o controle estiver ligado, segure <strong>PS</strong> até ele desligar. Segure <strong>PS</strong> e <strong>Create</strong> até a barra de luz piscar. Create fica à esquerda do painel de toque.</p><p>Pressione <strong>Xbox</strong> para ligar o controle <strong>Xbox Series X/S</strong>. Segure <strong>Pair</strong> na parte superior ao lado da porta USB por alguns segundos até o botão Xbox piscar rápido.</p><p>Selecione <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> no iPhone. Quando aparecer “Conectado”, volte ao Cinema Rumble.</p><p>Se o controle não aparecer, verifique a bateria, aproxime-o do iPhone e tente novamente.</p></details>
+<details><summary>Por que o controle não vibra?</summary><ol><li>Ajuste a intensidade acima de zero e toque em “Testar vibração” em “Parâmetros”. O teste funciona sem microfone. Se não sentir o pulso, verifique a bateria e reconecte o controle.</li><li>Toque em “Ativar vibração” e permita o acesso ao microfone.</li><li>Confira se o teste ou a versão completa está ativo. Use alto-falantes perto do iPhone. O microfone pode não captar o som dos fones. Aumente a sensibilidade se necessário. Se a conexão cair, reconecte o controle e reinicie a vibração.</li></ol></details>
+<details><summary>Microfone</summary><p>O Cinema Rumble transforma sons do ambiente em vibrações do controle. O áudio fica no dispositivo. O app não salva gravações nem envia áudio ao desenvolvedor, à Apple ou a terceiros.</p><p>A sessão pode continuar em segundo plano ou com a tela bloqueada. Toque em “Parar” para encerrá-la. Mesmo com a intensidade em zero, o microfone continua ativo.</p><p>Para retirar a permissão, desative o Cinema Rumble em Ajustes → Privacidade e Segurança → Microfone. Sem acesso, o som não aciona a vibração.</p></details>
+<details><summary>O que acontece após sete dias?</summary><p>Use os quatro modos grátis por 7 dias. Depois, será preciso comprar a versão completa para o controle vibrar com o som. Sem assinatura ou cobrança automática. Libere os quatro modos de vibração para sempre com uma única compra.</p></details>
+<details><summary>Restaurar compras</summary><p>Use na App Store a mesma Conta Apple usada na compra. Toque em “Restaurar compras” no menu “…” ou na tela de compra. Isso não reinicia o teste.</p></details>
+
+<footer><a href="index.html#pt-BR">Política de privacidade</a></footer>
+</article>
+<article lang="zh-Hans" id="zh-Hans" data-label="语言" data-suffix="">
+<h1>Cinema Rumble 支持</h1><div class="intro"><p>请提供 iPhone 型号、iOS 版本、手柄型号和问题出现前的操作步骤。请勿发送录音或付款信息。</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>常见问题</h2>
+<details open><summary>支持哪些手柄？</summary><p>目前仅支持 <strong>DualSense</strong> 和 <strong>Xbox Series X/S</strong> 手柄。通过蓝牙连接到 iPhone。在电脑或主机上玩游戏时，请用第二个手柄提供振动。</p></details>
+<details><summary>连接手柄</summary><p>在 iPhone 上打开 <strong>设置 → 蓝牙</strong>，开启蓝牙并停留在此页面。</p><p><strong>DualSense</strong> · 拔下 USB 线。如果手柄已开启，请按住 <strong>PS</strong> 键直至关机。 同时按住 <strong>PS</strong> 和 <strong>Create</strong> 键，直到灯条闪烁。Create 键位于触摸板左侧。</p><p>按 <strong>Xbox</strong> 键开启 <strong>Xbox Series X/S</strong> 手柄。 按住顶部 USB 接口旁的 <strong>Pair</strong> 配对键几秒，直到 Xbox 键快速闪烁。</p><p>在 iPhone 设备列表中选择 <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong>。显示“已连接”后，返回 Cinema Rumble。</p><p>如果未显示手柄，请检查电量，将手柄靠近 iPhone 后重试。</p></details>
+<details><summary>为什么手柄没有振动？</summary><ol><li>将振动强度调至零以上，打开“参数”，轻点“测试振动”。测试无需使用麦克风。如果没有振动，请检查手柄电量并重新连接。</li><li>轻点“开启振动”并允许访问麦克风。</li><li>确认试用期尚未结束或已解锁完整版。请使用 iPhone 附近的扬声器播放声音。麦克风可能无法拾取耳机中的声音。必要时请调高灵敏度。如果连接中断，请重新连接手柄并再次开启振动。</li></ol></details>
+<details><summary>麦克风</summary><p>Cinema Rumble 将环境声音转换为手柄振动。音频仅在设备上处理。应用不会保存录音，也不会将音频发送给开发者、Apple 或其他任何人。</p><p>应用在后台或锁屏时仍可继续分析声音。轻点“停止”即可结束。将振动强度调至零不会关闭麦克风。</p><p>若要撤销权限，请前往“设置”→“隐私与安全性”→“麦克风”，关闭 Cinema Rumble 的访问权限。关闭后，手柄无法随声音振动。</p></details>
+<details><summary>七天试用期结束后会怎样？</summary><p>免费试用全部四种模式 7 天。到期后，需购买完整版才能继续让手柄随声音振动。 无需订阅，不会自动扣费。 一次购买，永久解锁全部四种振动模式。</p></details>
+<details><summary>恢复购买</summary><p>使用购买时的 Apple 账户登录 App Store。在“…”菜单或购买页面轻点“恢复购买”。恢复购买不会重置试用期。</p></details>
+
+<footer><a href="index.html#zh-Hans">隐私政策</a></footer>
+</article>
+<article lang="ja" id="ja" data-label="言語" data-suffix="">
+<h1>Cinema Rumble サポート</h1><div class="intro"><p>iPhone の機種、iOS のバージョン、コントローラの機種、問題が起きる直前の操作をお知らせください。録音やお支払い情報は送らないでください。</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>よくある質問</h2>
+<details open><summary>どのコントローラに対応していますか？</summary><p>対応機種は <strong>DualSense</strong> と <strong>Xbox Series X/S</strong> のみです。BluetoothでiPhoneに接続します。PCやゲーム機で遊ぶときは振動用にもう1台用意してください。</p></details>
+<details><summary>接続方法</summary><p>iPhoneで <strong>設定 → Bluetooth</strong> を開き、Bluetoothをオンにして画面を開いたままにします。</p><p><strong>DualSense</strong> · USBケーブルを抜きます。電源が入っている場合は、切れるまで <strong>PS</strong> ボタンを押し続けます。 ライトバーが点滅するまで <strong>PS</strong> と <strong>Create</strong> を同時に長押しします。Createはタッチパッドの左側です。</p><p><strong>Xbox</strong> ボタンで <strong>Xbox Series X/S</strong> コントローラの電源を入れます。 上部のUSB端子横の <strong>Pair</strong> ボタンを数秒間押し、Xboxボタンが速く点滅するのを待ちます。</p><p>iPhoneの一覧で <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> を選び、「接続済み」と表示されたらCinema Rumbleに戻ります。</p><p>表示されない場合はバッテリーを確認し、iPhoneに近づけて再試行してください。</p></details>
+<details><summary>コントローラが振動しないのはなぜですか？</summary><ol><li>振動の強さをゼロより大きく設定し、「調整」で「振動をテスト」をタップします。テストにマイクは不要です。振動しない場合はバッテリーを確認し、再接続してください。</li><li>「振動を開始」をタップし、マイクへのアクセスを許可します。</li><li>無料体験期間中か完全版が有効かを確認してください。イヤホンの音はマイクに届かないことがあるので、iPhone の近くのスピーカーで音を出します。必要に応じて感度を上げてください。接続が切れた場合は再接続して振動を開始し直します。</li></ol></details>
+<details><summary>マイク</summary><p>Cinema Rumble は周囲の音をコントローラの振動に変換します。音声はデバイス上で処理されます。アプリは録音を保存せず、開発者、Apple、その他の第三者に音声を送信しません。</p><p>バックグラウンドや画面ロック中もセッションは続くことがあります。終了するには「停止」をタップします。振動の強さをゼロにしてもマイクは動作を続けます。</p><p>アクセスを取り消すには「設定」→「プライバシーとセキュリティ」→「マイク」で Cinema Rumble をオフにします。許可がないと音に合わせた振動は使えません。</p></details>
+<details><summary>7日間の無料体験が終わるとどうなりますか？</summary><p>全4モードを7日間無料で体験できます。期間終了後、音に合わせて振動させるには購入が必要です。 サブスクリプションや自動課金はありません。 一度の購入で全4種類の振動モードを無期限で楽しめます。</p></details>
+<details><summary>購入を復元</summary><p>購入時と同じ Apple Account で App Store にサインインし、「…」メニューまたは購入画面で「購入を復元」をタップします。無料体験はリセットされません。</p></details>
+
+<footer><a href="index.html#ja">プライバシーポリシー</a></footer>
+</article>
+<article lang="ko" id="ko" data-label="언어" data-suffix="">
+<h1>Cinema Rumble 지원</h1><div class="intro"><p>iPhone 모델, iOS 버전, 컨트롤러 모델 및 문제가 발생하기 직전의 동작을 알려 주세요. 녹음 파일이나 결제 정보는 보내지 마세요.</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>자주 묻는 질문</h2>
+<details open><summary>어떤 컨트롤러를 지원하나요?</summary><p>현재 <strong>DualSense</strong> 및 <strong>Xbox Series X/S</strong> 만 지원합니다. Bluetooth로 iPhone에 연결하세요. PC나 콘솔 게임에서는 별도의 컨트롤러를 진동용으로 사용하세요.</p></details>
+<details><summary>컨트롤러 연결</summary><p>iPhone에서 <strong>설정 → Bluetooth</strong> 를 열고 Bluetooth를 켠 뒤 화면을 그대로 두세요.</p><p><strong>DualSense</strong> · USB 케이블을 분리하세요. 컨트롤러가 켜져 있으면 꺼질 때까지 <strong>PS</strong> 버튼을 누르세요. 라이트 바가 깜박일 때까지 <strong>PS</strong> 와 <strong>Create</strong> 를 함께 누르세요. Create는 터치패드 왼쪽에 있습니다.</p><p><strong>Xbox</strong> 버튼을 눌러 <strong>Xbox Series X/S</strong> 컨트롤러를 켜세요. 상단 USB 포트 옆 <strong>Pair</strong> 버튼을 몇 초간 누르면 Xbox 버튼이 빠르게 깜박입니다.</p><p>iPhone에서 <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> 을 선택하세요. ‘연결됨’이 표시되면 Cinema Rumble로 돌아가세요.</p><p>컨트롤러가 보이지 않으면 배터리를 확인하고 iPhone에 가까이 둔 후 다시 시도하세요.</p></details>
+<details><summary>컨트롤러가 진동하지 않는 이유는 무엇인가요?</summary><ol><li>진동 강도를 0보다 높게 설정하고 ‘매개변수’에서 ‘진동 테스트’ 버튼을 누르세요. 테스트에는 마이크가 필요 없습니다. 진동이 없으면 배터리를 확인하고 다시 연결하세요.</li><li>‘진동 시작’을 누르고 마이크 접근을 허용하세요.</li><li>체험 기간이 남아 있거나 정식 버전이 활성화되어 있는지 확인하세요. 이어폰 소리는 마이크에 잡히지 않을 수 있으니 iPhone 가까이에서 스피커로 소리를 재생하세요. 필요하면 감도를 높이세요. 연결이 끊기면 다시 연결하고 진동을 시작하세요.</li></ol></details>
+<details><summary>마이크</summary><p>Cinema Rumble은 주변 소리를 컨트롤러 진동으로 변환합니다. 오디오는 기기에서만 처리됩니다. 앱은 녹음 파일을 저장하거나 개발자, Apple 또는 제삼자에게 오디오를 전송하지 않습니다.</p><p>백그라운드나 화면이 잠긴 상태에서도 세션이 계속될 수 있습니다. 종료하려면 ‘중지’ 버튼을 누르세요. 진동 강도를 0으로 낮춰도 마이크는 계속 작동합니다.</p><p>권한을 철회하려면 설정 → 개인정보 보호 및 보안 → 마이크에서 Cinema Rumble을 끄세요. 권한이 없으면 소리에 맞춘 진동을 사용할 수 없습니다.</p></details>
+<details><summary>7일 후에는 어떻게 되나요?</summary><p>7일간 네 가지 모드를 무료로 이용하세요. 이후에는 소리에 맞춰 진동하려면 구매가 필요합니다. 구독이나 자동 결제가 없습니다. 한 번 구매하면 네 가지 진동 모드를 영구적으로 이용할 수 있습니다.</p></details>
+<details><summary>구매 복원</summary><p>구입할 때 사용한 Apple 계정으로 App Store에 로그인하세요. ‘…’ 메뉴 또는 구입 화면에서 ‘구매 복원’ 버튼을 누르세요. 체험 기간은 초기화되지 않습니다.</p></details>
+
+<footer><a href="index.html#ko">개인정보 처리방침</a></footer>
+</article>
+<article lang="tr" id="tr" data-label="Dil" data-suffix="">
+<h1>Cinema Rumble Desteği</h1><div class="intro"><p>iPhone modelinizi, iOS sürümünü, kumanda modelini ve sorun öncesindeki adımları yazın. Ses kaydı veya ödeme bilgisi göndermeyin.</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>Sık sorulan sorular</h2>
+<details open><summary>Hangi kumandalar destekleniyor?</summary><p>Yalnızca <strong>DualSense</strong> ve <strong>Xbox Series X/S</strong> desteklenir. Kumandayı Bluetooth ile iPhone’a bağlayın. PC veya konsolda titreşim için ikinci bir kumanda kullanın.</p></details>
+<details><summary>Kumanda bağlama</summary><p>iPhone’da <strong>Ayarlar → Bluetooth</strong> bölümünü açın. Bluetooth’u açıp bu ekranda kalın.</p><p><strong>DualSense</strong> · USB kablosunu çıkarın. Kumanda açıksa kapanana kadar <strong>PS</strong> düğmesini basılı tutun. Işık çubuğu yanıp sönene kadar <strong>PS</strong> ve <strong>Create</strong> düğmelerini basılı tutun. Create dokunmatik yüzeyin solundadır.</p><p><strong>Xbox</strong> düğmesiyle <strong>Xbox Series X/S</strong> kumandasını açın. Üstte USB girişinin yanındaki <strong>Pair</strong> düğmesini Xbox düğmesi hızla yanıp sönene kadar birkaç saniye basılı tutun.</p><p>iPhone’da <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> aygıtını seçin. “Bağlı” yazınca Cinema Rumble’a dönün.</p><p>Kumanda görünmüyorsa pili kontrol edin, iPhone’a yaklaştırıp tekrar deneyin.</p></details>
+<details><summary>Kumanda neden titremiyor?</summary><ol><li>Şiddeti sıfırın üzerine çıkarın ve “Ayarlar” bölümünde “Titreşimi dene” düğmesine dokunun. Test için mikrofon gerekmez. Titreşim yoksa pili kontrol edip kumandayı yeniden bağlayın.</li><li>“Titreşimi başlat”a dokunun ve mikrofon erişimine izin verin.</li><li>Denemenin veya tam sürümün etkin olduğunu kontrol edin. iPhone yakınında hoparlör kullanın. Mikrofon kulaklıktaki sesi algılamayabilir. Gerekirse hassasiyeti artırın. Bağlantı kesilirse yeniden bağlanıp titreşimi tekrar başlatın.</li></ol></details>
+<details><summary>Mikrofon</summary><p>Cinema Rumble çevredeki sesleri oyun kumandasında titreşime dönüştürür. Ses cihazınızda kalır. Uygulama ses kaydı saklamaz ve geliştiriciye, Apple’a veya başkalarına ses göndermez.</p><p>Oturum arka planda ve ekran kilitliyken devam edebilir. Bitirmek için “Durdur” düğmesine dokunun. Şiddeti sıfıra indirseniz bile mikrofon çalışmaya devam eder.</p><p>İzni geri almak için Ayarlar → Gizlilik ve Güvenlik → Mikrofon bölümünde Cinema Rumble’ı kapatın. İzin olmadan sese bağlı titreşim çalışmaz.</p></details>
+<details><summary>Yedi gün sonra ne olur?</summary><p>Dört modu 7 gün ücretsiz dene. Ardından sese göre titreşim için tam sürümü satın alman gerekir. Abonelik veya otomatik ödeme yok. Tek bir satın alımla dört titreşim modunu da kalıcı olarak aç.</p></details>
+<details><summary>Satın alımları geri yükle</summary><p>App Store’da satın alırken kullandığınız Apple Hesabıyla giriş yapın. “…” menüsünde veya satın alma ekranında “Satın alımları geri yükle” düğmesine dokunun. Deneme süresi yeniden başlamaz.</p></details>
+
+<footer><a href="index.html#tr">Gizlilik Politikası</a></footer>
+</article>
+<article lang="pl" id="pl" data-label="Język" data-suffix="">
+<h1>Pomoc Cinema Rumble</h1><div class="intro"><p>Podaj model iPhone’a, wersję iOS, model kontrolera i czynności poprzedzające problem. Nie wysyłaj nagrań ani danych płatniczych.</p><a href="mailto:cinemarumble.support@gmail.com">cinemarumble.support@gmail.com</a></div><h2>Częste pytania</h2>
+<details open><summary>Które kontrolery są obsługiwane?</summary><p>Obsługiwane są tylko <strong>DualSense</strong> i <strong>Xbox Series X/S</strong>. Połącz kontroler z iPhone’em przez Bluetooth. Na PC lub konsoli użyj drugiego kontrolera do wibracji.</p></details>
+<details><summary>Łączenie kontrolera</summary><p>Na iPhonie otwórz <strong>Ustawienia → Bluetooth</strong>. Włącz Bluetooth i pozostaw ten ekran otwarty.</p><p><strong>DualSense</strong> · Odłącz kabel USB. Jeśli kontroler jest włączony, przytrzymaj <strong>PS</strong>, aż się wyłączy. Przytrzymaj <strong>PS</strong> i <strong>Create</strong>, aż pasek świetlny zacznie migać. Create jest po lewej stronie panelu dotykowego.</p><p>Naciśnij <strong>Xbox</strong>, aby włączyć kontroler <strong>Xbox Series X/S</strong>. Przytrzymaj przez kilka sekund <strong>Pair</strong> u góry obok portu USB, aż przycisk Xbox zacznie szybko migać.</p><p>Wybierz <strong>DualSense Wireless Controller / Xbox Wireless Controller</strong> na iPhonie. Po nawiązaniu połączenia wróć do Cinema Rumble.</p><p>Jeśli nie widać kontrolera, sprawdź baterię, zbliż go do iPhone’a i spróbuj ponownie.</p></details>
+<details><summary>Dlaczego kontroler nie wibruje?</summary><ol><li>Ustaw siłę powyżej zera. W sekcji „Parametry” stuknij „Sprawdź wibracje”. Test działa bez mikrofonu. Jeśli nie czujesz impulsu, sprawdź baterię i połącz kontroler ponownie.</li><li>Stuknij „Włącz wibracje” i zezwól na dostęp do mikrofonu.</li><li>Sprawdź, czy okres próbny lub pełna wersja są aktywne. Użyj głośników blisko iPhone’a. Mikrofon może nie wychwycić dźwięku ze słuchawek. W razie potrzeby zwiększ czułość. Po utracie połączenia połącz kontroler i ponownie uruchom wibracje.</li></ol></details>
+<details><summary>Mikrofon</summary><p>Cinema Rumble zamienia dźwięki otoczenia na wibracje kontrolera. Dźwięk pozostaje na urządzeniu. Aplikacja nie zapisuje nagrań ani nie wysyła dźwięku do twórcy, Apple ani innych podmiotów.</p><p>Sesja może trwać w tle i przy zablokowanym ekranie. Aby ją zakończyć, stuknij „Zatrzymaj”. Zmniejszenie siły do zera nie wyłącza mikrofonu.</p><p>Aby cofnąć zgodę, wyłącz Cinema Rumble w Ustawieniach → Prywatność i ochrona → Mikrofon. Bez dostępu dźwięk nie wywoła wibracji.</p></details>
+<details><summary>Co się stanie po siedmiu dniach?</summary><p>Wypróbuj wszystkie cztery tryby za darmo przez 7 dni. Później wibracje sterowane dźwiękiem wymagają zakupu. Bez subskrypcji i automatycznych opłat. Odblokuj wszystkie cztery tryby wibracji na zawsze jednym zakupem.</p></details>
+<details><summary>Odtwórz zakupy</summary><p>W App Store użyj tego samego konta Apple co przy zakupie. Stuknij „Odtwórz zakupy” w menu „…” lub na ekranie zakupu. Okres próbny nie rozpocznie się od nowa.</p></details>
+
+<footer><a href="index.html#pl">Polityka prywatności</a></footer>
 </article>
 </main>
-</body>
-</html>
+<script>
+const picker = document.querySelector('select');
+const pages = [...document.querySelectorAll('article')];
+function match(code) {
+  const tag = code.toLowerCase().split('-')[0];
+  return pages.find(page => page.lang.toLowerCase().split('-')[0] === tag);
+}
+function render() {
+  const active = match(location.hash.slice(1)) ||
+    (navigator.languages || [navigator.language]).map(match).find(Boolean) || pages[0];
+  for (const page of pages) page.hidden = page !== active;
+  picker.value = active.lang;
+  picker.setAttribute('aria-label', active.dataset.label);
+  document.documentElement.lang = active.lang;
+  document.title = active.querySelector('h1').textContent + (active.dataset.suffix || '');
+  picker.hidden = false;
+}
+picker.onchange = () => { location.hash = picker.value; };
+window.addEventListener('hashchange', render);
+window.addEventListener('languagechange', render);
+render();
+</script>
+</body></html>
